@@ -29,7 +29,7 @@
 
 ### Assalamu 'alaikum
 
-I am a **Computer Science and Engineering (CSE)** sophomore at the **Bangladesh University of Engineering and Technology (BUET)**. Interested in almost anything you can throw at me!!
+I am a **Computer Science and Engineering (CSE)** junior at the **Bangladesh University of Engineering and Technology (BUET)**. Interested in almost anything you can throw at me!!
 
 Reach me **[here](mailto:2305052@ugrad.cse.buet.ac.bd)**
 
